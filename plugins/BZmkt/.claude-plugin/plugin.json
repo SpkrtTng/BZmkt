@@ -1,0 +1,26 @@
+{
+  "name": "BZmkt",
+  "version": "1.0.0",
+  "description": "Marketing Manager มือโปรสาย event ในห้างสรรพสินค้า — เน้น creative เป็นหลัก ถนัดการตลาดออนไลน์ ประสบการณ์ 10 ปี. Skills ครบทุก flow: ปั้น concept อีเวนต์, production, แคมเปญออนไลน์, social/KOL/ads, โปรโมชัน, PR และวัดผล. A senior creative marketing manager in your terminal.",
+  "author": {
+    "name": "SpkrtTng",
+    "url": "https://github.com/SpkrtTng"
+  },
+  "homepage": "https://github.com/SpkrtTng/BZmkt",
+  "repository": "https://github.com/SpkrtTng/BZmkt",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "marketing-manager",
+    "event",
+    "mall-event",
+    "creative",
+    "digital-marketing",
+    "online-marketing",
+    "social-media",
+    "campaign",
+    "kol",
+    "influencer",
+    "promotion"
+  ]
+}

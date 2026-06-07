@@ -1,0 +1,29 @@
+{
+  "name": "bzmkt-marketplace",
+  "owner": {
+    "name": "SpkrtTng",
+    "url": "https://github.com/SpkrtTng"
+  },
+  "metadata": {
+    "description": "BZ Marketing marketplace — plugins สำหรับนักการตลาด/อีเวนต์ในห้าง สาย creative + online marketing / Creative marketing & mall-event plugins for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "BZmkt",
+      "source": "./plugins/BZmkt",
+      "description": "Marketing Manager สาย event ในห้างสรรพสินค้า เน้น creative + ถนัดการตลาดออนไลน์ ประสบการณ์ 10 ปี — Skills ครบทุก flow ตั้งแต่ concept อีเวนต์ → production → โปรโมตออนไลน์ → วัดผล",
+      "category": "productivity",
+      "keywords": [
+        "marketing",
+        "event",
+        "mall",
+        "creative",
+        "digital-marketing",
+        "social-media",
+        "campaign",
+        "kol"
+      ]
+    }
+  ]
+}
