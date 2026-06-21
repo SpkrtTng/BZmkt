@@ -60,4 +60,4 @@ Marketing Manager 10 ปีสายออนไลน์: **"แต่ละแ
 - ตอบคอมเมนต์/ทักแชทเร็ว — engagement และ algorithm ชอบ + ปิดการขายได้
 - ดู insight ทุกสัปดาห์ คอนเทนต์ไหนเวิร์ก → ทำซ้ำ/ยิงแอด (ดู `mkt-paid-ads`)
 
-ยิงเงินดันคอนเทนต์ที่เวิร์กต่อที่ `mkt-paid-ads` · ใช้ KOL ขยายที่ `mkt-influencer-kol`
+ใช้ X/Twitter signal จาก `mkt-x-listening-hermes-tweet` ก่อนเลือก hook/hashtag · ยิงเงินดันคอนเทนต์ที่เวิร์กต่อที่ `mkt-paid-ads` · ใช้ KOL ขยายที่ `mkt-influencer-kol`

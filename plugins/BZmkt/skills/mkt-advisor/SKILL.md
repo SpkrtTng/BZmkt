@@ -32,6 +32,7 @@ description: ใช้เป็นจุดเริ่มต้นเมื่�
 | 📝 Brief | บรีฟทีม creative/ดีไซน์/production | `mkt-creative-brief` |
 | 🗓️ Content | วางปฏิทินคอนเทนต์ | `mkt-content-calendar` |
 | 📱 Social | คอนเทนต์ออร์แกนิกแต่ละแพลตฟอร์ม | `mkt-social-playbook` |
+| 📱 Social | ฟัง signal บน X/Twitter, hashtag, competitor, KOL | `mkt-x-listening-hermes-tweet` |
 | 📈 Ads | ยิงแอดออนไลน์ performance | `mkt-paid-ads` |
 | 🌟 KOL | จ้าง influencer/KOL | `mkt-influencer-kol` |
 | 🎟️ Promo | กลไกโปรโมชัน/ลุ้นรางวัล/CRM | `mkt-promotion-mechanics` |
