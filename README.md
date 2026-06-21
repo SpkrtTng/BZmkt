@@ -30,7 +30,7 @@
 
 ---
 
-## 🛠️ Skills ทั้งหมด (15) / Full marketing & event flow
+## 🛠️ Skills ทั้งหมด (16) / Full marketing & event flow
 
 | Skill | ใช้เมื่อ / Use when | Stage |
 |-------|---------------------|-------|
@@ -44,6 +44,7 @@
 | `mkt-creative-brief` | บรีฟทีม creative/ดีไซน์/เอเจนซี | 📝 Brief |
 | `mkt-content-calendar` | ปฏิทินคอนเทนต์ teaser-live-echo | 🗓️ Content |
 | `mkt-social-playbook` | คอนเทนต์ TikTok/IG/FB/LINE | 📱 Social |
+| `mkt-x-listening-hermes-tweet` | ฟัง real-time signal บน X/Twitter ด้วย Hermes Tweet | 📱 Social |
 | `mkt-paid-ads` | ยิงแอด Meta/TikTok/Google + ROAS | 📈 Ads |
 | `mkt-influencer-kol` | จ้าง KOL/influencer/ดารา | 🌟 KOL |
 | `mkt-promotion-mechanics` | ลุ้นรางวัล/redeem/member/CRM | 🎟️ Promo |
@@ -73,7 +74,7 @@ BZmkt/  (marketplace repo)
     └── BZmkt/
         ├── .claude-plugin/
         │   └── plugin.json
-        ├── skills/               # 15 marketing skills
+        ├── skills/               # 16 marketing skills
         │   ├── mkt-advisor/SKILL.md
         │   ├── mkt-event-concept/SKILL.md
         │   └── ...

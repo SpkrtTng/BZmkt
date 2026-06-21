@@ -8,8 +8,8 @@ Marketing Manager มือโปรสาย event ในห้างสรร�
 /plugin install BZmkt@bzmkt-marketplace
 ```
 
-## Skills (15)
-`mkt-advisor` · `mkt-campaign-strategy` · `mkt-audience-insight` · `mkt-event-concept` · `mkt-event-production` · `mkt-event-budget` · `mkt-partnership-sponsorship` · `mkt-creative-brief` · `mkt-content-calendar` · `mkt-social-playbook` · `mkt-paid-ads` · `mkt-influencer-kol` · `mkt-promotion-mechanics` · `mkt-pr-media` · `mkt-measurement`
+## Skills (16)
+`mkt-advisor` · `mkt-campaign-strategy` · `mkt-audience-insight` · `mkt-event-concept` · `mkt-event-production` · `mkt-event-budget` · `mkt-partnership-sponsorship` · `mkt-creative-brief` · `mkt-content-calendar` · `mkt-social-playbook` · `mkt-x-listening-hermes-tweet` · `mkt-paid-ads` · `mkt-influencer-kol` · `mkt-promotion-mechanics` · `mkt-pr-media` · `mkt-measurement`
 
 ## วิธีใช้ / Usage
 แค่บอก Claude ว่าต้องการอะไร เช่น:
